@@ -1,0 +1,7 @@
+-I../../Vendor/build/universal/include
+-DHAVE_TIME_H=1
+-DHAVE_SYS_TYPES_H=1
+-DHAVE_SYS_STAT_H=1
+-DHAVE_STDINT_H=1
+-DHAVE_INTTYPES_H=1
+-DHAVE_ERRNO_H=1

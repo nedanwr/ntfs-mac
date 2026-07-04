@@ -26,3 +26,8 @@ xcuserdata/
 *.swp
 *.tmp
 *.log
+
+# Phase 0 spike build artifacts
+Vendor/build/
+Spikes/ntfs-harness/ntfs_harness
+Spikes/ntfs-harness/*.ntfs
