@@ -1,0 +1,733 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		816FAFFE2FF8DC62002398CD /* NTFSExtension.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = 816FAFF42FF8DC62002398CD /* NTFSExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		816FAFD42FF8DC0F002398CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816FAFBE2FF8DC0F002398CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816FAFC52FF8DC0F002398CD;
+			remoteInfo = NTFSMac;
+		};
+		816FAFDE2FF8DC0F002398CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816FAFBE2FF8DC0F002398CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816FAFC52FF8DC0F002398CD;
+			remoteInfo = NTFSMac;
+		};
+		816FAFFC2FF8DC62002398CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 816FAFBE2FF8DC0F002398CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 816FAFF32FF8DC62002398CD;
+			remoteInfo = NTFSExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		816FB0032FF8DC62002398CD /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				816FAFFE2FF8DC62002398CD /* NTFSExtension.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		816FAFC62FF8DC0F002398CD /* NTFSMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NTFSMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		816FAFD32FF8DC0F002398CD /* NTFSMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NTFSMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		816FAFDD2FF8DC0F002398CD /* NTFSMacUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NTFSMacUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		816FAFF42FF8DC62002398CD /* NTFSExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = NTFSExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		816FAFFF2FF8DC62002398CD /* Exceptions for "NTFSExtension" folder in "NTFSExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 816FAFF32FF8DC62002398CD /* NTFSExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		816FAFC82FF8DC0F002398CD /* NTFSMac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NTFSMac;
+			sourceTree = "<group>";
+		};
+		816FAFD62FF8DC0F002398CD /* NTFSMacTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NTFSMacTests;
+			sourceTree = "<group>";
+		};
+		816FAFE02FF8DC0F002398CD /* NTFSMacUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NTFSMacUITests;
+			sourceTree = "<group>";
+		};
+		816FAFF52FF8DC62002398CD /* NTFSExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				816FAFFF2FF8DC62002398CD /* Exceptions for "NTFSExtension" folder in "NTFSExtension" target */,
+			);
+			path = NTFSExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		816FAFC32FF8DC0F002398CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFD02FF8DC0F002398CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFDA2FF8DC0F002398CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFF12FF8DC62002398CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		816FAFBD2FF8DC0F002398CD = {
+			isa = PBXGroup;
+			children = (
+				816FAFC82FF8DC0F002398CD /* NTFSMac */,
+				816FAFD62FF8DC0F002398CD /* NTFSMacTests */,
+				816FAFE02FF8DC0F002398CD /* NTFSMacUITests */,
+				816FAFF52FF8DC62002398CD /* NTFSExtension */,
+				816FAFC72FF8DC0F002398CD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		816FAFC72FF8DC0F002398CD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				816FAFC62FF8DC0F002398CD /* NTFSMac.app */,
+				816FAFD32FF8DC0F002398CD /* NTFSMacTests.xctest */,
+				816FAFDD2FF8DC0F002398CD /* NTFSMacUITests.xctest */,
+				816FAFF42FF8DC62002398CD /* NTFSExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		816FAFC52FF8DC0F002398CD /* NTFSMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816FAFE72FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMac" */;
+			buildPhases = (
+				816FAFC22FF8DC0F002398CD /* Sources */,
+				816FAFC32FF8DC0F002398CD /* Frameworks */,
+				816FAFC42FF8DC0F002398CD /* Resources */,
+				816FB0032FF8DC62002398CD /* Embed ExtensionKit Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				816FAFFD2FF8DC62002398CD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				816FAFC82FF8DC0F002398CD /* NTFSMac */,
+			);
+			name = NTFSMac;
+			packageProductDependencies = (
+			);
+			productName = NTFSMac;
+			productReference = 816FAFC62FF8DC0F002398CD /* NTFSMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		816FAFD22FF8DC0F002398CD /* NTFSMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816FAFEA2FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMacTests" */;
+			buildPhases = (
+				816FAFCF2FF8DC0F002398CD /* Sources */,
+				816FAFD02FF8DC0F002398CD /* Frameworks */,
+				816FAFD12FF8DC0F002398CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				816FAFD52FF8DC0F002398CD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				816FAFD62FF8DC0F002398CD /* NTFSMacTests */,
+			);
+			name = NTFSMacTests;
+			packageProductDependencies = (
+			);
+			productName = NTFSMacTests;
+			productReference = 816FAFD32FF8DC0F002398CD /* NTFSMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		816FAFDC2FF8DC0F002398CD /* NTFSMacUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816FAFED2FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMacUITests" */;
+			buildPhases = (
+				816FAFD92FF8DC0F002398CD /* Sources */,
+				816FAFDA2FF8DC0F002398CD /* Frameworks */,
+				816FAFDB2FF8DC0F002398CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				816FAFDF2FF8DC0F002398CD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				816FAFE02FF8DC0F002398CD /* NTFSMacUITests */,
+			);
+			name = NTFSMacUITests;
+			packageProductDependencies = (
+			);
+			productName = NTFSMacUITests;
+			productReference = 816FAFDD2FF8DC0F002398CD /* NTFSMacUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		816FAFF32FF8DC62002398CD /* NTFSExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 816FB0002FF8DC62002398CD /* Build configuration list for PBXNativeTarget "NTFSExtension" */;
+			buildPhases = (
+				816FAFF02FF8DC62002398CD /* Sources */,
+				816FAFF12FF8DC62002398CD /* Frameworks */,
+				816FAFF22FF8DC62002398CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				816FAFF52FF8DC62002398CD /* NTFSExtension */,
+			);
+			name = NTFSExtension;
+			packageProductDependencies = (
+			);
+			productName = NTFSExtension;
+			productReference = 816FAFF42FF8DC62002398CD /* NTFSExtension.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		816FAFBE2FF8DC0F002398CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					816FAFC52FF8DC0F002398CD = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					816FAFD22FF8DC0F002398CD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 816FAFC52FF8DC0F002398CD;
+					};
+					816FAFDC2FF8DC0F002398CD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 816FAFC52FF8DC0F002398CD;
+					};
+					816FAFF32FF8DC62002398CD = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 816FAFC12FF8DC0F002398CD /* Build configuration list for PBXProject "NTFSMac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 816FAFBD2FF8DC0F002398CD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 816FAFC72FF8DC0F002398CD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				816FAFC52FF8DC0F002398CD /* NTFSMac */,
+				816FAFD22FF8DC0F002398CD /* NTFSMacTests */,
+				816FAFDC2FF8DC0F002398CD /* NTFSMacUITests */,
+				816FAFF32FF8DC62002398CD /* NTFSExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		816FAFC42FF8DC0F002398CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFD12FF8DC0F002398CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFDB2FF8DC0F002398CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFF22FF8DC62002398CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		816FAFC22FF8DC0F002398CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFCF2FF8DC0F002398CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFD92FF8DC0F002398CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		816FAFF02FF8DC62002398CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		816FAFD52FF8DC0F002398CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816FAFC52FF8DC0F002398CD /* NTFSMac */;
+			targetProxy = 816FAFD42FF8DC0F002398CD /* PBXContainerItemProxy */;
+		};
+		816FAFDF2FF8DC0F002398CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816FAFC52FF8DC0F002398CD /* NTFSMac */;
+			targetProxy = 816FAFDE2FF8DC0F002398CD /* PBXContainerItemProxy */;
+		};
+		816FAFFD2FF8DC62002398CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 816FAFF32FF8DC62002398CD /* NTFSExtension */;
+			targetProxy = 816FAFFC2FF8DC62002398CD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		816FAFE52FF8DC10002398CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		816FAFE62FF8DC10002398CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		816FAFE82FF8DC10002398CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		816FAFE92FF8DC10002398CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		816FAFEB2FF8DC10002398CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NTFSMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NTFSMac";
+			};
+			name = Debug;
+		};
+		816FAFEC2FF8DC10002398CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NTFSMac.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NTFSMac";
+			};
+			name = Release;
+		};
+		816FAFEE2FF8DC10002398CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMacUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = NTFSMac;
+			};
+			name = Debug;
+		};
+		816FAFEF2FF8DC10002398CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMacUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = NTFSMac;
+			};
+			name = Release;
+		};
+		816FB0012FF8DC62002398CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NTFSExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NTFSExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMac.NTFSExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		816FB0022FF8DC62002398CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NTFSExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NTFSExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nedanwr.NTFSMac.NTFSExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		816FAFC12FF8DC0F002398CD /* Build configuration list for PBXProject "NTFSMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816FAFE52FF8DC10002398CD /* Debug */,
+				816FAFE62FF8DC10002398CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816FAFE72FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816FAFE82FF8DC10002398CD /* Debug */,
+				816FAFE92FF8DC10002398CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816FAFEA2FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816FAFEB2FF8DC10002398CD /* Debug */,
+				816FAFEC2FF8DC10002398CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816FAFED2FF8DC10002398CD /* Build configuration list for PBXNativeTarget "NTFSMacUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816FAFEE2FF8DC10002398CD /* Debug */,
+				816FAFEF2FF8DC10002398CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		816FB0002FF8DC62002398CD /* Build configuration list for PBXNativeTarget "NTFSExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816FB0012FF8DC62002398CD /* Debug */,
+				816FB0022FF8DC62002398CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 816FAFBE2FF8DC0F002398CD /* Project object */;
+}
