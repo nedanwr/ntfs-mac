@@ -38,7 +38,7 @@
 		<key>FSShortName</key>
 		<string>NTFSExtensionshortname</string>
 		<key>FSSupportsBlockResources</key>
-		<false/>
+		<true/>
 		<key>FSSupportsGenericURLResources</key>
 		<false/>
 		<key>FSSupportsPathURLs</key>
